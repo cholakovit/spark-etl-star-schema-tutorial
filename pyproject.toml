@@ -1,7 +1,7 @@
 [project]
 name = "spark-etl-tutorial-complex"
 version = "0.1.0"
-description = "Add your description here"
+description = "PySpark ETL: CSV to partitioned Parquet star schema (facts + dimensions)"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
